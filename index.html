@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="압력용기 설계 20년 엔지니어 김종민의 포트폴리오. 설계의 정밀함으로 AI와 웹을 배웁니다.">
+  <title>김종민 | Engineer × AI Portfolio</title>
+
+  <!-- 웹 폰트 (Google Fonts, 허용) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- 아이콘 (Font Awesome, 허용) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- 외부 스타일시트 -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- 외부 자바스크립트: defer = HTML을 다 읽은 뒤에 실행 -->
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- ============ HEADER : 로고 + 메뉴 + 다크모드 버튼 ============ -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="주요 메뉴">
+      <a href="#hero" class="nav__logo">
+        <span class="nav__logo-mark">K</span>김종민
+      </a>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="다크 모드 전환">
+          <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        </button>
+        <button type="button" class="icon-btn nav__hamburger" id="hamburger"
+                aria-label="메뉴 열기" aria-controls="nav-menu" aria-expanded="false">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO : 인사말 + CTA 버튼 ============ -->
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="hero__eyebrow">DWG. NO. 2026-001 · PORTFOLIO</p>
+          <h1 class="hero__title">
+            안녕하세요,<br>
+            <span class="hero__name">김종민</span>입니다.
+          </h1>
+          <p class="hero__lead">
+            20년 동안 <strong>압력용기</strong>를 설계했습니다.<br>
+            이제 같은 정밀함으로 <strong>AI와 웹</strong>을 설계합니다.
+          </p>
+          <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary">프로젝트 보기</a>
+            <a href="#contact" class="btn btn--ghost">연락하기</a>
+          </div>
+        </div>
+        <figure class="hero__visual">
+          <img src="images/hero-vessel.svg"
+               alt="설계 압력과 치수가 표시된 압력용기 설계 도면 일러스트"
+               width="420" height="300">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT : 자기소개 + 프로필 이미지 ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section__head">
+          <span class="section__no">01</span>
+          <h2 class="section__title">About Me</h2>
+        </header>
+
+        <div class="about">
+          <figure class="about__photo">
+            <img src="images/profile.svg"
+                 alt="안전모를 쓰고 노트북 앞에 앉은 엔지니어 일러스트 프로필"
+                 width="320" height="320">
+          </figure>
+
+          <div class="about__body">
+            <p class="about__intro">
+              건축공학을 전공하고 건축기사 자격을 취득한 뒤, 약 20년간 압력용기 기계설계를
+              해 왔습니다. 최근 3년은 석유화학 현장에서 실제 설비가 돌아가는 모습을 가까이에서
+              보았습니다. 지금은 코디세이 AI올인원 과정에서 <strong>설계자의 눈으로 AI와 웹을
+              다시 배우는 중</strong>입니다.
+            </p>
+
+            <ol class="timeline">
+              <li class="timeline__item">
+                <span class="timeline__tag">START</span>
+                <h3 class="timeline__title">건축공학 전공 · 건축기사</h3>
+                <p class="timeline__desc">구조와 하중을 읽는 기초를 다졌습니다.</p>
+              </li>
+              <li class="timeline__item">
+                <span class="timeline__tag">20 YRS</span>
+                <h3 class="timeline__title">압력용기 기계설계</h3>
+                <p class="timeline__desc">강도 계산, 도면 작성, 제작 검토까지 설계 전 과정을 수행했습니다.</p>
+              </li>
+              <li class="timeline__item">
+                <span class="timeline__tag">3 YRS</span>
+                <h3 class="timeline__title">석유화학 플랜트</h3>
+                <p class="timeline__desc">설계한 장비가 실제 공정에서 운전되는 현장을 경험했습니다.</p>
+              </li>
+              <li class="timeline__item timeline__item--now">
+                <span class="timeline__tag">NOW</span>
+                <h3 class="timeline__title">코디세이 AI올인원</h3>
+                <p class="timeline__desc">프롬프트, AI 도구, 웹 개발을 처음부터 배우고 있습니다.</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS : 기술 스택 목록 ============ -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <header class="section__head">
+          <span class="section__no">02</span>
+          <h2 class="section__title">Skills</h2>
+        </header>
+
+        <div class="skills">
+          <article class="skill-card">
+            <i class="fa-solid fa-gears skill-card__icon" aria-hidden="true"></i>
+            <h3 class="skill-card__title">Engineering</h3>
+            <ul class="skill-card__list">
+              <li>압력용기 설계</li>
+              <li>강도 계산</li>
+              <li>설계 도면 작성</li>
+              <li>제작·검사 검토</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <i class="fa-solid fa-building skill-card__icon" aria-hidden="true"></i>
+            <h3 class="skill-card__title">Plant &amp; Building</h3>
+            <ul class="skill-card__list">
+              <li>건축기사</li>
+              <li>석유화학 공정 이해</li>
+              <li>현장 운전·설비 관리</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <i class="fa-solid fa-code skill-card__icon" aria-hidden="true"></i>
+            <h3 class="skill-card__title">Web (Learning)</h3>
+            <ul class="skill-card__list">
+              <li>HTML5 · 시맨틱 마크업</li>
+              <li>CSS3 · Flexbox · Grid</li>
+              <li>JavaScript (ES6+)</li>
+              <li>Git · GitHub Pages</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <i class="fa-solid fa-robot skill-card__icon" aria-hidden="true"></i>
+            <h3 class="skill-card__title">AI Tools</h3>
+            <ul class="skill-card__list">
+              <li>Claude 활용</li>
+              <li>프롬프트 설계</li>
+              <li>AI 업무 자동화</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS : GitHub API 연동 카드 (JS로 채움) ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section__head">
+          <span class="section__no">03</span>
+          <h2 class="section__title">Projects</h2>
+        </header>
+        <p class="section__desc">GitHub 저장소 목록을 실시간으로 불러옵니다.</p>
+
+        <!-- 상태 표시 영역: 로딩 / 에러 / 빈 상태 메시지가 들어갈 자리 -->
+        <div class="status" id="projects-status" aria-live="polite">
+          <span class="spinner" aria-hidden="true"></span>
+          <span>프로젝트를 불러오는 중...</span>
+        </div>
+
+        <!-- 카드 목록: JavaScript가 map()으로 카드를 만들어 넣는 곳 -->
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT : 문의 폼 ============ -->
+    <section class="section section--alt" id="contact">
+      <div class="container">
+        <header class="section__head">
+          <span class="section__no">04</span>
+          <h2 class="section__title">Contact</h2>
+        </header>
+        <p class="section__desc">협업이나 질문이 있으시면 편하게 남겨 주세요.</p>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-field">
+            <label for="name">이름</label>
+            <input type="text" id="name" name="name" placeholder="홍길동" autocomplete="name">
+            <p class="form-error" id="name-error"></p>
+          </div>
+
+          <div class="form-field">
+            <label for="email">이메일</label>
+            <input type="email" id="email" name="email" placeholder="name@example.com" autocomplete="email">
+            <p class="form-error" id="email-error"></p>
+          </div>
+
+          <div class="form-field">
+            <label for="message">메시지</label>
+            <textarea id="message" name="message" rows="5" placeholder="내용을 입력해 주세요"></textarea>
+            <p class="form-error" id="message-error"></p>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--block">보내기</button>
+          <p class="form-success" id="form-success" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER : 저작권 + 소셜 링크 ============ -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">&copy; 2026 김종민. Designed like a pressure vessel: safe and solid.</p>
+      <ul class="footer__social">
+        <li>
+          <a href="https://github.com/KimJonMin" id="github-link" target="_blank" rel="noopener" aria-label="GitHub">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a href="#contact" aria-label="이메일 문의">
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- 맨 위로 버튼 (스크롤 300px 이상에서 나타나게) -->
+  <button type="button" class="scroll-top" id="scroll-top" aria-label="맨 위로 이동">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+</body>
+</html>
